@@ -3,8 +3,15 @@ import { BirdHandler } from '../src/handlers/birdHandler';
 import { XiaomiHandler } from '../src/handlers/xiaomiHandler';
 import { LimeHandler } from '../src/handlers/limeHandler';
 import { TierHandler } from '../src/handlers/tierHandler';
+import { StromerHandler } from '../src/handlers/stromerHandler';
 
 export const BRANDS: Brand[] = [
+  {
+    key: 'stromer',
+    name: 'Stromer',
+    icon: 'bicycle-outline',
+    handler: StromerHandler,
+  },
   {
     key: 'bird',
     name: 'Bird',
